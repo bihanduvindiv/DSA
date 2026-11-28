@@ -18,7 +18,7 @@
 ```mermaid
 flowchart LR
     S1["🔥 Sub 1: Done (4/4)\nStacks & Queues"] --> S2["🌊 Sub 2: Done (4/4)\nCircular & Linked Lists"]
-    S2 --> S3["🔮 Sub 3: Next (0/4)\nPointer Stacks & Fibonacci"]
+    S2 --> S3["🔮 Sub 3: Done (4/4)\nLinked Structures & Fibonacci"]
     S3 --> S4["🧡 Sub 4: Planned (0/4)\nHanoi & Elementary Sorts"]
     S4 --> S5["⚡ Sub 5: Planned (0/4)\nMerge & Quick Sorts"]
     S5 --> S6["🌳 Sub 6: Planned (0/3)\nBST & Self-Balancing AVL"]
@@ -110,18 +110,18 @@ flowchart LR
 
 | Milestone | Topic / Data Structure & Algorithm | Java File in Repository | Time Complexity & Key Focus | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **🔥 Sub 1** | **QueueStack — Push Friendly** | [QueueStack\_PushFriendly.java](https://www.google.com/search?q=.%2FQueueStack_PushFriendly.java) | `🟢 Push: O(1)` · `🟠 Pop: O(n)` — Fast writes; shifts elements between queues only when popping. | ✅ Live |
-| **🔥 Sub 1** | **QueueStack — Pop Friendly** | [QueueStack\_PopFriendly.java](https://www.google.com/search?q=.%2FQueueStack_PopFriendly.java) | `🟠 Push: O(n)` · `🟢 Pop: O(1)` — Reorders elements on push so every pop is instant. | ✅ Live |
-| **🔥 Sub 1** | **Unbounded Array Stack** | [UnboundedArrayStack.java](https://www.google.com/search?q=.%2FUnboundedArrayStack.java) | `🟢 Amortized O(1)` — Dynamic array that doubles on overflow and halves when sparse. | ✅ Live |
-| **🔥 Sub 1** | **StackQueue — Enqueue Friendly** | [StackQueue\_EnqueueFriendly.java](https://www.google.com/search?q=.%2FStackQueue_EnqueueFriendly.java) | `🟢 Enqueue: O(1)` · `🟠 Dequeue: O(n)` — Two LIFO stacks working together as a FIFO queue. | ✅ Live |
-| **🌊 Sub 2** | **StackQueue — Dequeue Friendly** | [StackQueue\_DequeueFriendly.java](https://www.google.com/search?q=.%2FStackQueue_DequeueFriendly.java) | `🟠 Enqueue: O(n)` · `🟢 Dequeue: O(1)` — Pre-flips stacks on insert for instant retrieval. | ✅ Live |
-| **🌊 Sub 2** | **Array Circular Queue** | [ArrayCircularQueue.java](https://www.google.com/search?q=.%2FArrayCircularQueue.java) | `🟢 Enqueue/Dequeue: O(1)` — Modulo ring buffer (`(rear + 1) % cap`) with zero wasted space. | ✅ Live |
-| **🌊 Sub 2** | **Singly Linked List** | [SinglyLinkedList.java](https://www.google.com/search?q=.%2FSinglyLinkedList.java) | `🟢 Head: O(1)` · `🟠 Insert End / Display: O(n)` — Dynamic chain of nodes linked by forward pointers. | ✅ Live |
-| **🌊 Sub 2** | **Doubly Linked List** | [DoublyLinkedList.java](https://www.google.com/search?q=.%2FDoublyLinkedList.java) | `🟢 Head/Tail Insert: O(1)` — Two-way node list (`prev` ⇄ `next`) supporting forward and backward display. | ✅ Live |
-| **🔮 Sub 3** | **Circular Doubly Linked List** | `CircularDoublyLinkedList.java` | `🟢 Ends: O(1)` — Continuous bidirectional loop connecting the tail back to the head. | ⏳ Next |
-| **🔮 Sub 3** | **Linked List Stack** | `LinkedListStack.java` | `🟢 Push/Pop: O(1)` — Pointer-based LIFO stack with no array resizing overhead. | ⏳ Next |
-| **🔮 Sub 3** | **Linked List FIFO Queue** | `LinkedListFIFOQueue.java` | `🟢 Enqueue/Dequeue: O(1)` — Pointer-based queue anchored at `front` and `rear`. | ⏳ Next |
-| **🔮 Sub 3** | **Rabbit Problem** | `RabbitProblem.java` | `🟠 Iterative: O(n)` — Fibonacci population growth sequence modeled in Java. | ⏳ Next |
+| **🔥 Sub 1** | **QueueStack — Push Friendly** | [QueueStack\_PushFriendly.java](./QueueStack_PushFriendly.java) | `🟢 Push: O(1)` · `🟠 Pop: O(n)` — Fast writes; shifts elements between queues only when popping. | ✅ Live |
+| **🔥 Sub 1** | **QueueStack — Pop Friendly** | [QueueStack\_PopFriendly.java](./QueueStack_PopFriendly.java) | `🟠 Push: O(n)` · `🟢 Pop: O(1)` — Reorders elements on push so every pop is instant. | ✅ Live |
+| **🔥 Sub 1** | **Unbounded Array Stack** | [UnboundedArrayStack.java](./UnboundedArrayStack.java) | `🟢 Amortized O(1)` — Dynamic array that doubles on overflow and halves when sparse. | ✅ Live |
+| **🔥 Sub 1** | **StackQueue — Enqueue Friendly** | [StackQueue\_EnqueueFriendly.java](./StackQueue_EnqueueFriendly.java) | `🟢 Enqueue: O(1)` · `🟠 Dequeue: O(n)` — Two LIFO stacks working together as a FIFO queue. | ✅ Live |
+| **🌊 Sub 2** | **StackQueue — Dequeue Friendly** | [StackQueue\_DequeueFriendly.java](./StackQueue_DequeueFriendly.java) | `🟠 Enqueue: O(n)` · `🟢 Dequeue: O(1)` — Pre-flips stacks on insert for instant retrieval. | ✅ Live |
+| **🌊 Sub 2** | **Array Circular Queue** | [ArrayCircularQueue.java](./ArrayCircularQueue.java) | `🟢 Enqueue/Dequeue: O(1)` — Modulo ring buffer (`(rear + 1) % cap`) with zero wasted space. | ✅ Live |
+| **🌊 Sub 2** | **Singly Linked List** | [SinglyLinkedList.java](./SinglyLinkedList.java) | `🟢 Head: O(1)` · `🟠 Insert End / Display: O(n)` — Dynamic chain of nodes linked by forward pointers. | ✅ Live |
+| **🌊 Sub 2** | **Doubly Linked List** | [DoublyLinkedList.java](./DoublyLinkedList.java) | `🟢 Head/Tail Insert: O(1)` — Two-way node list (`prev` ⇄ `next`) supporting forward and backward display. | ✅ Live |
+| **🔮 Sub 3** | **Circular Doubly Linked List** | [CircularDoublyLinkedList.java](./CircularDoublyLinkedList.java) | `🟢 Add Last / Remove First: O(1)` — Continuous bidirectional loop connecting the tail back to the head. | ✅ Live |
+| **🔮 Sub 3** | **Linked List Stack** | [LinkedListStack.java](./LinkedListStack.java) | `🟢 Push/Pop: O(1)` — Pointer-based LIFO stack with no array resizing overhead. | ✅ Live |
+| **🔮 Sub 3** | **Linked List FIFO Queue** | [LinkedListFIFOQueue.java](./LinkedListFIFOQueue.java) | `🟢 Enqueue/Dequeue: O(1)` — Pointer-based queue anchored at `front` and `rear`. | ✅ Live |
+| **🔮 Sub 3** | **Rabbit Problem** | [RabbitProblem.java](./RabbitProblem.java) | `🟠 Iterative: O(n)` — Assumes the classic Fibonacci rabbit-pair problem. | ✅ Live |
 | **🧡 Sub 4** | **Hanoi Tower** | `HanoiTower.java` | `🔴 Moves: O(2ⁿ)` — Recursive solver moving $n$ disks across three pegs in $2^n - 1$ steps. | ⏳ Planned |
 | **🧡 Sub 4** | **Bubble Sort Algorithm** | `BubbleSort.java` | `🔴 Time: O(n²)` — Adjacent-pair comparisons moving the largest values to the end. | ⏳ Planned |
 | **🧡 Sub 4** | **Optimized Bubble Sort** | `OptimizedBubbleSort.java` | `🟢 Best: O(n)` · `🔴 Avg: O(n²)` — Early-exit `swapped` flag stops as soon as the array is sorted. | ⏳ Planned |
@@ -141,11 +141,11 @@ flowchart LR
 git clone https://github.com/bihanduvindiv/DSA.git
 cd DSA
 
-# 2. Compile any Java file (e.g., DoublyLinkedList.java)
-javac DoublyLinkedList.java
+# 2. Compile a Submission 3 example
+javac RabbitProblem.java
 
 # 3. Run the program
-java DoublyLinkedList
+java RabbitProblem
 ```
 
 ---
@@ -178,18 +178,18 @@ flowchart LR
 
 | 提出回 | アルゴリズム・データ構造 | ソースコード | 計算量と実装のポイント | ステータス |
 | :--- | :--- | :--- | :--- | :--- |
-| **🔥 第1回** | **QueueStack（Push優先型）** | [QueueStack\_PushFriendly.java](https://www.google.com/search?q=.%2FQueueStack_PushFriendly.java) | `🟢 Push: O(1)` · `🟠 Pop: O(n)` — 2つのキューでLIFOを構築し、書き込み速度を最大化。 | ✅ 完了 |
-| **🔥 第1回** | **QueueStack（Pop優先型）** | [QueueStack\_PopFriendly.java](https://www.google.com/search?q=.%2FQueueStack_PopFriendly.java) | `🟠 Push: O(n)` · `🟢 Pop: O(1)` — 追加時に順序を整え、読み出しを即座に実行。 | ✅ 完了 |
-| **🔥 第1回** | **可変長配列スタック (Unbounded Array Stack)** | [UnboundedArrayStack.java](https://www.google.com/search?q=.%2FUnboundedArrayStack.java) | `🟢 ならし O(1)` — データの増減に合わせて配列サイズを動的に拡大・縮小。 | ✅ 完了 |
-| **🔥 第1回** | **StackQueue（Enqueue優先型）** | [StackQueue\_EnqueueFriendly.java](https://www.google.com/search?q=.%2FStackQueue_EnqueueFriendly.java) | `🟢 Enqueue: O(1)` · `🟠 Dequeue: O(n)` — 2つのスタックを組み合わせてFIFOキューを実現。 | ✅ 完了 |
-| **🌊 第2回** | **StackQueue（Dequeue優先型）** | [StackQueue\_DequeueFriendly.java](https://www.google.com/search?q=.%2FStackQueue_DequeueFriendly.java) | `🟠 Enqueue: O(n)` · `🟢 Dequeue: O(1)` — 取り出しを最速化した2スタック構成。 | ✅ 完了 |
-| **🌊 第2回** | **循環配列キュー (ArrayCircularQueue)** | [ArrayCircularQueue.java](https://www.google.com/search?q=.%2FArrayCircularQueue.java) | `🟢 追加/削除: O(1)` — 剰余演算（`%`）で配列の先頭と末尾を繋ぐリングバッファ。 | ✅ 完了 |
-| **🌊 第2回** | **単方向連結リスト (SinglyLinkedList)** | [SinglyLinkedList.java](https://www.google.com/search?q=.%2FSinglyLinkedList.java) | `🟢 先頭: O(1)` · `🟠 末尾挿入/表示: O(n)` — ポインタで一方向に繋がる基本的な連結リスト。 | ✅ 完了 |
-| **🌊 第2回** | **双方向連結リスト (DoublyLinkedList)** | [DoublyLinkedList.java](https://www.google.com/search?q=.%2FDoublyLinkedList.java) | `🟢 先頭/末尾挿入: O(1)` — 前後ポインタ（`prev` ⇄ `next`）による順方向・逆方向表示対応リスト。 | ✅ 完了 |
-| **🔮 第3回** | **循環双方向連結リスト (CircularDoublyLinkedList)** | `CircularDoublyLinkedList.java` | `🟢 両端: O(1)` — 先頭と末尾を双方向に連結した循環リスト。 | ⏳ 次回 |
-| **🔮 第3回** | **連結リストスタック (LinkedListStack)** | `LinkedListStack.java` | `🟢 Push/Pop: O(1)` — サイズ制限のないポインタ型LIFOスタック。 | ⏳ 次回 |
-| **🔮 第3回** | **連結リストFIFOキュー (LinkedListFIFOQueue)** | `LinkedListFIFOQueue.java` | `🟢 Enqueue/Dequeue: O(1)` — `front` と `rear` ポインタを用いた高速キュー。 | ⏳ 次回 |
-| **🔮 第3回** | **ウサギの繁殖問題 (Rabbit Problem)** | `RabbitProblem.java` | `🟠 反復: O(n)` — フィボナッチ数列を用いた個体数増加モデル。 | ⏳ 次回 |
+| **🔥 第1回** | **QueueStack（Push優先型）** | [QueueStack\_PushFriendly.java](./QueueStack_PushFriendly.java) | `🟢 Push: O(1)` · `🟠 Pop: O(n)` — 2つのキューでLIFOを構築し、書き込み速度を最大化。 | ✅ 完了 |
+| **🔥 第1回** | **QueueStack（Pop優先型）** | [QueueStack\_PopFriendly.java](./QueueStack_PopFriendly.java) | `🟠 Push: O(n)` · `🟢 Pop: O(1)` — 追加時に順序を整え、読み出しを即座に実行。 | ✅ 完了 |
+| **🔥 第1回** | **可変長配列スタック (Unbounded Array Stack)** | [UnboundedArrayStack.java](./UnboundedArrayStack.java) | `🟢 ならし O(1)` — データの増減に合わせて配列サイズを動的に拡大・縮小。 | ✅ 完了 |
+| **🔥 第1回** | **StackQueue（Enqueue優先型）** | [StackQueue\_EnqueueFriendly.java](./StackQueue_EnqueueFriendly.java) | `🟢 Enqueue: O(1)` · `🟠 Dequeue: O(n)` — 2つのスタックを組み合わせてFIFOキューを実現。 | ✅ 完了 |
+| **🌊 第2回** | **StackQueue（Dequeue優先型）** | [StackQueue\_DequeueFriendly.java](./StackQueue_DequeueFriendly.java) | `🟠 Enqueue: O(n)` · `🟢 Dequeue: O(1)` — 取り出しを最速化した2スタック構成。 | ✅ 完了 |
+| **🌊 第2回** | **循環配列キュー (ArrayCircularQueue)** | [ArrayCircularQueue.java](./ArrayCircularQueue.java) | `🟢 追加/削除: O(1)` — 剰余演算（`%`）で配列の先頭と末尾を繋ぐリングバッファ。 | ✅ 完了 |
+| **🌊 第2回** | **単方向連結リスト (SinglyLinkedList)** | [SinglyLinkedList.java](./SinglyLinkedList.java) | `🟢 先頭: O(1)` · `🟠 末尾挿入/表示: O(n)` — ポインタで一方向に繋がる基本的な連結リスト。 | ✅ 完了 |
+| **🌊 第2回** | **双方向連結リスト (DoublyLinkedList)** | [DoublyLinkedList.java](./DoublyLinkedList.java) | `🟢 先頭/末尾挿入: O(1)` — 前後ポインタ（`prev` ⇄ `next`）による順方向・逆方向表示対応リスト。 | ✅ 完了 |
+| **🔮 第3回** | **循環双方向連結リスト (CircularDoublyLinkedList)** | [CircularDoublyLinkedList.java](./CircularDoublyLinkedList.java) | `🟢 末尾追加 / 先頭削除: O(1)` — 先頭と末尾を双方向に連結した循環リスト。 | ✅ 完了 |
+| **🔮 第3回** | **連結リストスタック (LinkedListStack)** | [LinkedListStack.java](./LinkedListStack.java) | `🟢 Push/Pop: O(1)` — サイズ制限のないポインタ型LIFOスタック。 | ✅ 完了 |
+| **🔮 第3回** | **連結リストFIFOキュー (LinkedListFIFOQueue)** | [LinkedListFIFOQueue.java](./LinkedListFIFOQueue.java) | `🟢 Enqueue/Dequeue: O(1)` — `front` と `rear` ポインタを用いた高速キュー。 | ✅ 完了 |
+| **🔮 第3回** | **ウサギの繁殖問題 (Rabbit Problem)** | [RabbitProblem.java](./RabbitProblem.java) | `🟠 反復: O(n)` — 古典的なフィボナッチのウサギのつがいの問題を想定。 | ✅ 完了 |
 | **🧡 第4回** | **ハノイの塔 (Hanoi Tower)** | `HanoiTower.java` | `🔴 手数: O(2ⁿ)` — 再帰呼び出しで $n$ 枚の円盤を $2^n - 1$ 手で移動。 | ⏳ 予定 |
 | **🧡 第4回** | **バブルソート (Bubble Sort)** | `BubbleSort.java` | `🔴 計算量: O(n²)` — 隣り合う要素を比較・交換して整列する基本ソート。 | ⏳ 予定 |
 | **🧡 第4回** | **改良版バブルソート (Optimized Bubble Sort)** | `OptimizedBubbleSort.java` | `🟢 最良: O(n)` · `🔴 平均: O(n²)` — 整列完了を検知して早期終了するバブルソート。 | ⏳ 予定 |
